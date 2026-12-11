@@ -1,6 +1,6 @@
 ---
 wp_id: WP-0070
-titre: "Demande d'initialisation de la portée RTBF (assistant-méthode-RTBF) au portefeuille RTBF « innovation techno »"
+titre: "Demande d'initialisation de la portée RTBF (openkizuna-RTBF) au portefeuille RTBF « innovation techno »"
 type: livrable
 statut: a-faire
 priorite: haute
@@ -26,7 +26,7 @@ op_id_num: "487944"
 ## Objectif
 
 Préparer (et envoyer) la **demande d'initialisation** de la **Portée 2**
-(`assistant-projet-pm2-rtbf` → « assistant-méthode-RTBF ») auprès du
+(`openkizuna-RTBF` → « openkizuna-RTBF ») auprès du
 **portefeuille « innovation techno »** de la RTBF : l'entrée dans l'arbitrage
 portefeuille RTBF (fiche + BC validé — la mécanique 26/11 : la fiche fait
 entrer le projet dans le portefeuille, le BC justifie l'investissement).
